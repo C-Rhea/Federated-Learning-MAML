@@ -1,0 +1,13 @@
+torch==2.2.2
+torchvision==0.17.2
+numpy==1.26.4
+fastapi==0.110.0
+uvicorn[standard]==0.22.0
+httpx==0.24.1
+opacus==1.4.0
+prometheus-client==0.20.0
+pyyaml==6.0
+requests==2.31.0
+pytest==8.1.1
+# Optional: commonly useful for experiments (not strictly required by code)
+scikit-learn==1.4.2
